@@ -28,13 +28,13 @@
         "v8Flags": "--expose_gc"
     },
     "dependencies": {
-        "@angular/common": "2.0.0-rc.3",
-        "@angular/compiler": "2.0.0-rc.3",
-        "@angular/core": "2.0.0-rc.3",
+        "@angular/common": "20.3.25",
+        "@angular/compiler": "20.3.25",
+        "@angular/core": "20.3.25",
         "@angular/http": "2.0.0-rc.3",
         "@angular/platform-browser": "2.0.0-rc.3",
         "@angular/platform-browser-dynamic": "2.0.0-rc.3",
-        "@angular/platform-server": "2.0.0-rc.3",
+        "@angular/platform-server": "19.2.25",
         "@angular/router": "3.0.0-alpha.7",
         "@angular/router-deprecated": "2.0.0-rc.2",
         "nativescript-angular": "0.2.0",
